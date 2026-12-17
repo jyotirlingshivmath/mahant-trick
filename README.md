@@ -5,6 +5,26 @@
 
 > **Attribution:** This project records the method's naming and practical application as developed in the Jyotirling Shivmath automation work, attributed to Mahant Rajesh Kumar Tiwari “Ranjan”. The underlying `workflow_run` event is a GitHub feature. This repository does not claim that the event itself was invented here or make an independently verified worldwide first-invention claim.
 
+## Research Publication
+
+**Mahant Trick: A Practical Workflow-Orchestration Method Using GitHub Actions**
+
+Author: Dr. Rajesh Kumar Tiwari "Ranjan"  
+Affiliation: Mahant Jyotirling Shivmath Lucknow
+
+This research paper presents the Mahant Trick method for practical workflow orchestration using GitHub Actions.
+
+- **Publication Type:** Preprint
+- **Repository:** Zenodo
+- **Publication Date:** 17 December 2026
+- **DOI:** [10.5281/zenodo.25315169](https://doi.org/10.5281/zenodo.25315169)
+- **All Versions DOI:** [10.5281/zenodo.25315168](https://doi.org/10.5281/zenodo.25315168)
+- **License:** CC BY 4.0
+
+### Cite this work
+
+Tiwari, D. R. K. "Ranjan". (2026). *Mahant Trick: A Practical Workflow-Orchestration Method Using GitHub Actions*. Zenodo. https://doi.org/10.5281/zenodo.25315169
+
 ## Try the live demo
 
 This repository contains two isolated workflows that demonstrate the chain without touching any production automation.
