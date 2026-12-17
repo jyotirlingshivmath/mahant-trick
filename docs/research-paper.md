@@ -101,7 +101,7 @@ The appropriate choice depends on whether the downstream task requires the upstr
 
 A public demonstration repository was prepared:
 
-https://github.com/lettermanagementorthosgpgi/Mahant-Trick
+https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick
 
 The demonstration contains separate upstream and downstream GitHub Actions workflows.
 
@@ -114,8 +114,8 @@ In the recorded successful demonstration:
 
 The recorded runs can be examined here:
 
-- Upstream: https://github.com/lettermanagementorthosgpgi/Mahant-Trick/actions/runs/49767287807
-- Downstream: https://github.com/lettermanagementorthosgpgi/Mahant-Trick/actions/runs/49767317471
+- Upstream: https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick/actions/runs/49767287807
+- Downstream: https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick/actions/runs/49767317471
 
 These run records demonstrate the event-based connection in the example repository. They do not establish that every possible workflow configuration or external service integration will work without additional setup.
 
@@ -159,14 +159,14 @@ The public demonstration repository provides example configurations and recorded
 
 Public source repository:
 
-https://github.com/lettermanagementorthosgpgi/Mahant-Trick
+https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick
 
 Useful resources:
 
-- README: https://github.com/lettermanagementorthosgpgi/Mahant-Trick/blob/main/README.md
-- Core principle: https://github.com/lettermanagementorthosgpgi/Mahant-Trick/blob/main/docs/core-principle.md
-- Case study: https://github.com/lettermanagementorthosgpgi/Mahant-Trick/blob/main/docs/case-study.md
-- Troubleshooting: https://github.com/lettermanagementorthosgpgi/Mahant-Trick/blob/main/docs/troubleshooting.md
+- README: https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick/blob/main/README.md
+- Core principle: https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick/blob/main/docs/core-principle.md
+- Case study: https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick/blob/main/docs/case-study.md
+- Troubleshooting: https://github.com/lettermanagementorthosgpgi-coder/Mahant-Trick/blob/main/docs/troubleshooting.md
 
 ## 10. Author Declaration
 
